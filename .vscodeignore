@@ -1,0 +1,17 @@
+src/**
+webview/src/**
+webview/node_modules/**
+webview/tsconfig.json
+webview/vite.config.ts
+webview/postcss.config.js
+webview/tailwind.config.js
+webview/package-lock.json
+node_modules/**
+docs/**
+.git/**
+.gitignore
+.claude/**
+.charlie-code/**
+.mcp.json
+tsconfig.json
+*.map
